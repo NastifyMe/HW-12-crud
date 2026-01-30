@@ -1,4 +1,3 @@
-
 const API_URL = "http://localhost:3000/students";
 
 const getStudentsBtn = document.getElementById("get-students-btn");
